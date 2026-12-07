@@ -1,0 +1,63 @@
+############################################################
+#        👑  VIP HOSTING BOT  -  SETTINGS FILE  👑         #
+#   Sirf '=' ke baad wali jagah bharni hai. Baaki mat chhedo #
+############################################################
+
+
+# ╔══════════════════════════════════════════════════════╗
+# ║  📦 BOX 1 : BOT TOKEN  (zaroori)                      ║
+# ║  Kahan se milega: Telegram me @BotFather kholo        ║
+# ║  /newbot bhejo -> naam do -> wo TOKEN dega            ║
+# ║  Token aisa dikhta hai:  123456789:ABCdefGHIjkl...    ║
+# ║  Neeche '=' ke baad paste karo (space mat dena)       ║
+# ╚══════════════════════════════════════════════════════╝
+BOT_TOKEN=
+
+
+# ╔══════════════════════════════════════════════════════╗
+# ║  📦 BOX 2 : ADMIN ID / CHAT ID  (zaroori)             ║
+# ║  Ye aapka apna Telegram ID hai (sirf numbers)         ║
+# ║  Kahan se milega: Telegram me @userinfobot kholo,     ║
+# ║  Start dabao -> wo "Id: 123456789" batayega           ║
+# ║  Ek se zyada admin ho to comma se: 1111,2222          ║
+# ╚══════════════════════════════════════════════════════╝
+ADMIN_IDS=
+
+
+# ╔══════════════════════════════════════════════════════╗
+# ║  📦 BOX 3 : OWNER USERNAME                            ║
+# ║  Aapka Telegram username @ ke saath                   ║
+# ║  Example:  @rahul_vip                                 ║
+# ╚══════════════════════════════════════════════════════╝
+OWNER_USERNAME=@your_username
+
+
+# ╔══════════════════════════════════════════════════════╗
+# ║  💰 BOX 4 : PAISA / UPI  (paisa kamane ke liye)       ║
+# ║  UPI_ID   = jis UPI par payment lena hai              ║
+# ║  UPI_NAME = aapka naam                                ║
+# ║  Example:  UPI_ID=rahul@paytm                         ║
+# ╚══════════════════════════════════════════════════════╝
+UPI_ID=
+UPI_NAME=Owner
+
+
+# ╔══════════════════════════════════════════════════════╗
+# ║  💎 BOX 5 : PREMIUM PLANS  (din:price)                ║
+# ║  7 din = 50 rupaye, 30 din = 150, 90 din = 350        ║
+# ║  Badalna ho to bas numbers badlo, comma se alag rakho ║
+# ╚══════════════════════════════════════════════════════╝
+PLANS=7:50,30:150,90:350
+CURRENCY=₹
+
+
+# ╔══════════════════════════════════════════════════════╗
+# ║  ⚙️ BOX 6 : LIMITS  (chhedna zaroori nahi)            ║
+# ║  FREE_LIMIT    = free user kitni files rakh sakta hai ║
+# ║  PREMIUM_LIMIT = premium user kitni files             ║
+# ║  MAX_FILE_MB   = ek file ka max size                  ║
+# ╚══════════════════════════════════════════════════════╝
+BOT_NAME=VIP HOSTING BOT
+FREE_LIMIT=2
+PREMIUM_LIMIT=15
+MAX_FILE_MB=5
